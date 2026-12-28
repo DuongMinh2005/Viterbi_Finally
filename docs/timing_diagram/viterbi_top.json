@@ -1,0 +1,17 @@
+{
+  "signal": [
+    { "name": "clk",            "wave": "p..................." },
+    { "name": "rstn",           "wave": "01.................." },
+    { "name": "viterbi_enable", "wave": "0.10................" },
+    { "name": "input_data",     "wave": "x.3x................", "data": ["16-bit"] },
+    { "name": "state (u_ctrl)", "wave": "2..3.......45.......", "data": ["IDLE", "ACS (8T)", "MIN", "TB (8T)"] },
+    { "name": "en_load",        "wave": "0.10................" },
+    { "name": "en_acs",         "wave": "0..1.......0........" },
+    { "name": "en_min",         "wave": "0..........10......." },
+    { "name": "en_tb",          "wave": "0...........1......0" },
+    { "name": "output_data",    "wave": "2...........4......5", "data": ["prev", "shift bit7..0", "valid"] },
+    { "name": "output_done",    "wave": "0..................10" }
+  ],
+  "head": { "text": "viterbi_top - Optimized 6-block Timing (18 clock cycles latency)" },
+  "foot": { "text": "Requirement: min 200 MHz (5.0 ns) | Target: 500 MHz (2.0 ns)" }
+}

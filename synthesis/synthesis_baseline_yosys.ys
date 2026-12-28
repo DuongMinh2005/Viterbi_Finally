@@ -1,0 +1,15 @@
+#===============================================================================
+# Yosys Synthesis Script - Baseline v0 (Unoptimized reference)
+# Same synthesis recipe (abc -g cmos2) for fair apples-to-apples comparison.
+#===============================================================================
+read_verilog ../docs/baseline_rtl/viterbi_top_baseline.v
+
+hierarchy -check -top viterbi_top
+proc; opt; fsm; opt; memory; opt
+techmap; opt
+abc -g cmos2
+opt_clean -purge
+
+stat -top viterbi_top
+
+write_verilog -noattr outputs/viterbi_top_netlist_v0_baseline.v

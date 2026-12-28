@@ -1,0 +1,15 @@
+VCD info: dumpfile waves/tb_viterbi_top.vcd opened for output.
+=== TEST 1: File-based verification (output.txt vs input.txt) ===
+File test result: 256/256 PASS (0 FAIL)
+=== TEST 2: PDF Reference Example Check ===
+PDF example PASS: enc=0011010111111011 -> dec=00011001 (low 12b=010111111011 -> low 6b=011001)
+=== TEST 3: Protocol & Disturbance Immunity Check ===
+=== TEST 4: Async Reset Recovery Check ===
+=== TEST 5: Single-bit Error Correction (256 x 16 = 4096 cases) ===
+1-bit error (bits 0..13):  3584/3584 PASS (0 FAIL)
+1-bit error (bits 14..15, unterminated tail ties): 256/512 match
+=== TEST 6: Multi-bit Corrupted Stress Patterns ===
+=================================================================
+ALL REQUIRED TESTS PASSED! (File: 256/256, 1-bit[0..13]: 3584/3584, Proto: PASS)
+=================================================================
+../tb/tb_top/tb_viterbi_top.v:331: $finish called at 436895000 (1ps)

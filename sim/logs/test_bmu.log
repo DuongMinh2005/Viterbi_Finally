@@ -1,0 +1,3 @@
+VCD info: dumpfile waves/test_bmu.vcd opened for output.
+UNIT TEST BMU: 4/4 PASS (0 FAIL)
+../tb/tests/test_bmu.v:46: $finish called at 4000 (1ps)

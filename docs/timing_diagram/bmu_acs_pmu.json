@@ -1,0 +1,11 @@
+{
+  "signal": [
+    { "name": "clk",        "wave": "p..........." },
+    { "name": "en_acs",     "wave": "01.......0.." },
+    { "name": "sym_in[1:0]","wave": "x33333333x..", "data": ["s0","s1","s2","s3","s4","s5","s6","s7"] },
+    { "name": "bm_00..11",  "wave": "x44444444x..", "data": ["b0","b1","b2","b3","b4","b5","b6","b7"] },
+    { "name": "pm0..pm3",   "wave": "255555555...", "data": ["0,5,5,5","t1","t2","t3","t4","t5","t6","t7","t8"] },
+    { "name": "surv_row",   "wave": "x66666666x..", "data": ["r0","r1","r2","r3","r4","r5","r6","r7"] }
+  ],
+  "head": { "text": "u_pmu + u_bmu + u_acs (8 cycles ACS accumulation)" }
+}

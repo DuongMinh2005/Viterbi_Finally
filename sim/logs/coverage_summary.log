@@ -1,0 +1,24 @@
+=== Verilator Coverage Summary (6-block viterbi_top) ===
+viterbi_acs.v          v_toggle  :  68/ 72 ( 94.44%)
+viterbi_bmu.v          v_toggle  :  12/ 12 (100.00%)
+viterbi_fsm.v          v_branch  :   6/  6 (100.00%)
+viterbi_fsm.v          v_line    :  10/ 10 (100.00%)
+viterbi_fsm.v          v_toggle  :  16/ 16 (100.00%)
+viterbi_min.v          v_toggle  :  23/ 23 (100.00%)
+viterbi_pmu.v          v_branch  :   2/  2 (100.00%)
+viterbi_pmu.v          v_line    :   3/  3 (100.00%)
+viterbi_pmu.v          v_toggle  :  62/ 62 (100.00%)
+viterbi_top.v          v_toggle  :  72/ 72 (100.00%)
+viterbi_traceback.v    v_branch  :   2/  2 (100.00%)
+viterbi_traceback.v    v_line    :   4/  4 (100.00%)
+viterbi_traceback.v    v_toggle  :  54/ 58 ( 93.10%)
+
+Uncovered toggle bits (8 - all mathematically constant):
+  viterbi_acs.v:26 [v_toggle] cand0_a[3]
+  viterbi_acs.v:27 [v_toggle] cand1_a[3]
+  viterbi_acs.v:28 [v_toggle] cand2_a[3]
+  viterbi_acs.v:29 [v_toggle] cand3_a[3]
+  viterbi_traceback.v:23 [v_toggle] surv_mem[24]
+  viterbi_traceback.v:23 [v_toggle] surv_mem[26]
+  viterbi_traceback.v:23 [v_toggle] surv_mem[28]
+  viterbi_traceback.v:23 [v_toggle] surv_mem[30]

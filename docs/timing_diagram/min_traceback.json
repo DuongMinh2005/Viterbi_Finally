@@ -1,0 +1,13 @@
+{
+  "signal": [
+    { "name": "clk",          "wave": "p..........." },
+    { "name": "en_min",       "wave": "010........." },
+    { "name": "en_tb",        "wave": "0.1.......0." },
+    { "name": "best_state",   "wave": "3x..........", "data": ["min_s"] },
+    { "name": "tb_state",     "wave": "x.44444444x.", "data": ["s8","s7","s6","s5","s4","s3","s2","s1"] },
+    { "name": "surv_mem[3:0]","wave": "x.66666666x.", "data": ["r7","r6","r5","r4","r3","r2","r1","r0"] },
+    { "name": "output_data",  "wave": "2..55555555.", "data": ["old","b7","b6","b5","b4","b3","b2","b1","{b7..b0}"] },
+    { "name": "output_done",  "wave": "0.........10" }
+  ],
+  "head": { "text": "u_min + u_tb (1 cycle min select + 8 cycles LIFO traceback)" }
+}

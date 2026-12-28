@@ -1,0 +1,24 @@
+#===============================================================================
+# Yosys Synthesis Script - Optimized v1 (6 hierarchical blocks)
+# Maps to generic CMOS gates (abc -g cmos2) keeping 6-block hierarchy for
+# floorplan/block-level area & logic-depth analysis.
+#===============================================================================
+read_verilog ../rtl/viterbi_fsm.v
+read_verilog ../rtl/viterbi_pmu.v
+read_verilog ../rtl/viterbi_bmu.v
+read_verilog ../rtl/viterbi_acs.v
+read_verilog ../rtl/viterbi_min.v
+read_verilog ../rtl/viterbi_traceback.v
+read_verilog ../rtl/viterbi_top.v
+
+hierarchy -check -top viterbi_top
+proc; opt; fsm; opt; memory; opt
+techmap; opt
+abc -g cmos2
+opt_clean -purge
+
+# Hierarchical stat report (per-block breakdown for >= 5 blocks layout)
+stat -top viterbi_top
+
+# Write synthesized gate-level netlist
+write_verilog -noattr outputs/viterbi_top_netlist_v1.v

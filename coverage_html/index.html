@@ -1,0 +1,40 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<title>Viterbi 6-Block Coverage Report</title>
+<style>
+body{font-family:Arial,sans-serif;margin:24px;color:#111;background:#fff}
+h1,h2{margin-bottom:8px}
+table{border-collapse:collapse;width:100%;max-width:860px;margin-bottom:24px}
+th,td{border:1px solid #444;padding:6px 10px;text-align:left;font-size:14px}
+th{background:#e6e6e6}
+.ok{font-weight:bold;color:#111;background:#f2f2f2}
+.warn{font-weight:bold;color:#333;background:#fff}
+code{font-family:monospace}
+</style></head><body>
+<h1>Báo cáo Code Coverage — Viterbi Decoder (6 blocks)</h1>
+<p>Nguồn dữ liệu: <code>cov_store/viterbi_opt_coverage.dat</code> (Verilator 5.020)</p>
+<h2>1. Tổng hợp theo module</h2>
+<table><tr><th>Module</th><th>Loại Coverage</th><th>Hit / Total</th><th>Tỷ lệ</th></tr><tr><td>viterbi_acs.v</td><td>v_toggle</td><td>68/72</td><td class="warn">94.44%</td></tr>
+<tr><td>viterbi_bmu.v</td><td>v_toggle</td><td>12/12</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_fsm.v</td><td>v_branch</td><td>6/6</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_fsm.v</td><td>v_line</td><td>10/10</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_fsm.v</td><td>v_toggle</td><td>16/16</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_min.v</td><td>v_toggle</td><td>23/23</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_pmu.v</td><td>v_branch</td><td>2/2</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_pmu.v</td><td>v_line</td><td>3/3</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_pmu.v</td><td>v_toggle</td><td>62/62</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_top.v</td><td>v_toggle</td><td>72/72</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_traceback.v</td><td>v_branch</td><td>2/2</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_traceback.v</td><td>v_line</td><td>4/4</td><td class="ok">100.00%</td></tr>
+<tr><td>viterbi_traceback.v</td><td>v_toggle</td><td>54/58</td><td class="warn">93.10%</td></tr>
+</table>
+<h2>2. Các bit chưa đảo (tất cả đều cố định về mặt toán học)</h2>
+<table><tr><th>Module</th><th>Dòng</th><th>Loại</th><th>Tín hiệu</th><th>Hits</th></tr><tr><td>viterbi_acs.v</td><td>26</td><td>v_toggle</td><td><code>cand0_a[3]</code></td><td>0</td></tr>
+<tr><td>viterbi_acs.v</td><td>27</td><td>v_toggle</td><td><code>cand1_a[3]</code></td><td>0</td></tr>
+<tr><td>viterbi_acs.v</td><td>28</td><td>v_toggle</td><td><code>cand2_a[3]</code></td><td>0</td></tr>
+<tr><td>viterbi_acs.v</td><td>29</td><td>v_toggle</td><td><code>cand3_a[3]</code></td><td>0</td></tr>
+<tr><td>viterbi_traceback.v</td><td>23</td><td>v_toggle</td><td><code>surv_mem[24]</code></td><td>0</td></tr>
+<tr><td>viterbi_traceback.v</td><td>23</td><td>v_toggle</td><td><code>surv_mem[26]</code></td><td>0</td></tr>
+<tr><td>viterbi_traceback.v</td><td>23</td><td>v_toggle</td><td><code>surv_mem[28]</code></td><td>0</td></tr>
+<tr><td>viterbi_traceback.v</td><td>23</td><td>v_toggle</td><td><code>surv_mem[30]</code></td><td>0</td></tr>
+</table>
+</body></html>
